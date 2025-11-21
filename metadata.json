@@ -1,0 +1,7 @@
+{
+  "name": "IntelliLearn AI",
+  "description": "Adaptive AI Tutor with personalized learning paths and real-time guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
